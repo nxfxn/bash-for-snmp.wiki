@@ -1,5 +1,5 @@
-Welcome to the bash-for-snmp wiki!
-Assignment #4: Writing a basic SNMP script
+# Writing a basic SNMP script
+
 You will share a testbed with a group member as in a prior assignment. Complete as
 a group the SNMP configuration part (steps 1-2 in the list below). The rest of steps
 are to be completed individually.

@@ -3,7 +3,7 @@
 You will share a testbed with a group member as in a prior assignment. Complete as
 a group the SNMP configuration part (steps 1-2 in the list below). The rest of steps
 are to be completed individually.
-Server 172.26.50.173 will be used to access the private network that you will use.
+Server xx.xx.xx.xx will be used to access the private network that you will use.
 Procedure
 1. Enable SNMP in all switches and routers. Use community “public” as RO.
 2. Each group member will use a different Linux PC, so decide who will use
